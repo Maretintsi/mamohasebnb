@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html>
+  <head>
+  <title>Mamohase B&B</title>
+  <h1>
+    <image src="C:\Users\matje\OneDrive\Documents\Mamohase Rural Stay\Mamohase2.png" width="200" height="100"> 
+    </image>
+    <image src="C:\Users\matje\OneDrive\Documents\Mamohase Rural Stay\Mamohase2.png" width="200" height="100"> 
+    </image>
+    <image src="C:\Users\matje\OneDrive\Documents\Mamohase Rural Stay\Mamohase2.png" width="200" height="100"> 
+    </image>
+  </h1>
+  </head>
+   
+<body>
+<!--Font awesome for icons-->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+  h1 {
+    text-align:center;
+  }
+  
+  p1 {
+    text-align:center;
+  }
+  
+  h2 {
+    text-align:aside;
+  }
+  
+  .topnav {
+    background-color: gray;
+    overflow:auto;
+    width:100%;
+  }
+
+  .topnav a {
+    float:left;
+    display: block;
+    color: white;
+    text-align: left;
+    padding: 18px 24px;
+    text-decoration: none;
+    font-size: 17px;
+    width:10%;
+  }
+
+  .topnav a:hover {
+    background-color: #ddd;
+    color: black;
+  }
+  
+  .topnav a.active {
+    background-color: #D44638;
+    color: white;
+  }
+  
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body, html {
+    height: 100%;
+    font-family: Arial, sans-serif;
+  }
+
+  .hero {
+    height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .overlay {
+    max-width: 800px;
+  }
+
+  .hero-logo {
+    width: 250px;
+    max-width: 100%;
+    margin-bottom: 20px;
+  }
+
+  .hero-title {
+    font-size: 2.5rem;
+    color: #D44638;
+    margin-bottom: 5px;
+  }
+
+  .hero-subtitle {
+    text-align:center;
+    font-size: 1.2rem;
+    color: #333;
+  }
+  
+  .footer {
+    background-color: #D44638;
+    color: white;
+    text-align: center;
+    padding: 15px 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    font-size: 0.9rem;
+  }
+  
+  .contact-buttons {
+    display: flex;
+    gap: 15px;
+    margin: 20px 0;
+    justify-content: center;
+  }
+  
+  .contact-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    color: white;
+    font-size: 24px;
+    text-decoration: none;
+    transition: transform 0.3s, box-shadow 0.3s;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+    flex-direction: column;
+  }
+  
+  .contact-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  }
+  
+  .phone-btn {
+    background-color: #25D366; /* Green color for phone */
+  }
+  
+  .whatsapp-btn {
+    background-color: #25D366; /* WhatsApp green */
+  }
+  
+  .gmail-btn {
+    background-color: #D44638; /* Gmail red */
+  }
+  
+  /* Tooltip style */
+  .tooltip {
+    position: relative;
+    display: inline-block;
+  }
+  
+  .tooltip .tooltiptext {
+    visibility: hidden;
+    width: 120px;
+    background-color: #555;
+    color: #fff;
+    text-align: center;
+    border-radius: 6px;
+    padding: 5px;
+    position: absolute;
+    z-index: 1;
+    bottom: 125%;
+    left: 50%;
+    margin-left: -60px;
+    opacity: 0;
+    transition: opacity 0.3s;
+    font-size: 14px;
+  }
+  
+  .tooltip:hover .tooltiptext {
+    visibility: visible;
+    opacity: 1;
+  } 
+  
+  .hero {
+    height: 100vh;
+    background-color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .overlay {
+    max-width: 700px;
+  }
+  
+  h2 {
+    text-align:center-right;
+  }
+  
+  .contact-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+  }
+</style>
+
+<div class="topnav" id="myTopnav">
+  <br>
+  <a href="home.html" class="active">Home</a>
+  <a href="About.html">About</a>
+  <a href="rooms.html">Rooms</a>
+  <a href="Foods.html">Foods</a>
+  <a href="activities.html">Activities</a>
+  <a href="contacts.html">Contacts</a>
+   <a href="location.html">Location</a>
+  
+</div>
+
+<div class="hero">
+  <div class="overlay">
+    <div class="contact-buttons">
+      <!-- Phone Button -->
+      <div class="tooltip">
+        <a href="tel:+26659047041/+26666301786" class="contact-btn phone-btn">
+          <i class="fas fa-phone-alt contact-icon"></i>
+          <span>Call Us</span>
+        </a>
+        <span class="tooltiptext">Call: +266 5904 7041 or +266 6630 1786</span>
+      </div>
+      
+      <!-- WhatsApp Button -->
+      <div class="tooltip">
+        <a href="https://wa.me/+26659047041?text=Hello%20I%20have%20a%20question" target="_blank" class="contact-btn whatsapp-btn">
+          <i class="fab fa-whatsapp contact-icon"></i>
+          <span>WhatsApp</span>
+        </a>
+        <span class="tooltiptext">Chat on WhatsApp</span>
+      </div>
+      
+      <!-- Gmail Button -->
+      <div class="tooltip">
+        <a href="mailto:morutiramonotsi@gmail.com?subject=Question&body=Hello%20I%20have%20a%20question" class="contact-btn gmail-btn">
+          <i class="fas fa-envelope contact-icon"></i>
+          <span>Email Us</span>
+        </a>
+        <span class="tooltiptext">Email: morutiramonotsi@gmail.com</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<h1>
+  <image src="C:\Users\matje\OneDrive\Documents\Mamohase Rural Stay\Mamohase2.png" width="200" height="100"> 
+  </image>
+</h1>
+
+<footer class="footer">
+  <p>&copy; 2025 Maretintsi Matjelo. All rights reserved.</p>
+</footer>
+
+</html>
